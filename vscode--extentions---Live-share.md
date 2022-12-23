@@ -20,7 +20,7 @@
 
 ![image](https://user-images.githubusercontent.com/70140547/209282318-c11c255a-13ae-4c74-acb8-c4889a779711.png)
 
-5. 서치바에 뜨는 Invite Others (copy link)를 선택하면 링크가 복사됩니다. 
+5. 서치바에 뜨는 Invite Others (copy link)를 선택하면 링크가 복사가 되고 아래와 같은 안내 문구가 뜹니다. 
 
 ![image](https://user-images.githubusercontent.com/70140547/209282104-df9766b8-0db8-4cc5-bdd4-ec8a65e30c0c.png)
 
