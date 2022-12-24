@@ -1,5 +1,5 @@
 ## 목적
-빠른 구현과 테스팅을 위해 `vscode extentions`의 `Live share`를 사용했습니다.
+빠른 구현과 테스팅을 위해 `vscode extensions`의 `Live share`를 사용했습니다.
 
 
 ## 사용 방법
